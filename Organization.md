@@ -3,7 +3,7 @@ The following page informs about organizational aspects of our project. First we
 ## Introducing the Team
 
 
-![team](https://user-images.githubusercontent.com/43637271/51741457-46b61780-2097-11e9-9e5d-8082dc49247b.png)
+![team](https://user-images.githubusercontent.com/43637271/51806785-80954280-227e-11e9-9ba7-13f36e5a5a74.png)
 
 
 ## Responsibilities
