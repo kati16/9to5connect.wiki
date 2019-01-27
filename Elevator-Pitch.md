@@ -1,0 +1,1 @@
+![Elevator Pitch](https://user-images.githubusercontent.com/43638090/51788383-ca4a3400-217d-11e9-883d-19cb55beea0d.PNG)

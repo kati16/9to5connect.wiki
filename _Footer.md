@@ -1,0 +1,1 @@
+Documentation by _Katerina O., Katharina S., Sebastian H., Tamara S._

@@ -1,0 +1,10 @@
+Using our [User Stories](https://github.com/kati16/9to5connect/wiki/User-Stories) we created a User Story Mapping to combine the acceptance criteria named by our potential users with our ideal Customer Journey. This method is very common in software development and helps understanding and visualizing the product and the process it is supposed to serve.<br>
+Our User Story Mapping identifies three different user profiles: the meeting manager/host, the meeting participant, and the intern. Whereas all three have the basic role of a meeting attendee, and the intern gets a special position as an assistant to clarify some workflows.
+<br>
+<img src="https://user-images.githubusercontent.com/43637926/51786395-f1940780-2163-11e9-9071-0fbe2a166b31.PNG" width="175" height="150" />
+### User Story Mapping<br>
+![MVP](https://user-images.githubusercontent.com/43637926/51790033-5cf3ce80-2190-11e9-9d06-8c5a9ce7c005.png)
+<br>
+Our User Story Mapping additionally includes two different sections: the MVP and "Undefined".<br>
+**MVP** is short for minimum viable product and describes a version of our product that is shipable. Here, shipable is defined for the product to fulfill the minimum acceptance criteria hard- and softwarewise. <br>
+**Unscheduled** contains a variety of different features which potentially enhace our product and may be developed in future releases.
