@@ -2,7 +2,7 @@
 [Introduction](https://github.com/kati16/9to5connect/wiki/Introduction)<br>
 [Organization](https://github.com/kati16/9to5connect/wiki/Organization)<br>
 [Living Lab Method](https://github.com/kati16/9to5connect/wiki/Living-Lab-Method)<br>
-[IoT Design Principles](https://github.com/kati16/9to5connect/wiki/IoT)<br>
+[IoT Design Principles](https://github.com/kati16/9to5connect/wiki/IoT-Design-Principles)<br>
 
 # Iteration 1
 [Co Creation](https://github.com/kati16/9to5connect/wiki/Co-Creation)<br>
