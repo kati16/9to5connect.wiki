@@ -19,9 +19,10 @@
 * [Mock Up](https://github.com/kati16/9to5connect/wiki/Mock-Up)
 
 [Experimentation](https://github.com/kati16/9to5connect/wiki/Experimentation)<br>
+* [Test Set Up]
 [Evaluation](https://github.com/kati16/9to5connect/wiki/Evaluation)<br>
-* [Expected Outcome](-)
-* [Validation](-)
+* [Expected Outcome]
+* [Validation]
 
 # Video
 [Video]
