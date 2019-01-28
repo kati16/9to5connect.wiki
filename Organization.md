@@ -35,4 +35,4 @@ The recording for the **Video** was done with a _camera_, a _smartphone_ and a _
 
 For the **Prototype** we used _NFC reader, NFC tags, LED signs_ and a _Raspberry Pi_.
 
-As **collabroation** and **storange** tools we used _Slack_ and _Dropbox_. The results were then uploaded to _Github_.
+As **collaboration** and **storage** tools we used _Slack_ and _Dropbox_. The results were then uploaded to _Github_.
