@@ -33,7 +33,7 @@ For the creation of the **documentation** we used _Microsoft Office (Word, Excel
 
 The recording for the **video** was done with a _camera_, a _smartphone_ and a _gimbal_. For editing _DaVinci Resolve_ was used.
 
-The voice over for the **video** was recorded with _Audacity_.
+The voice over for the **video** was recorded with _Audacity_ and an external _microphone_.
 
 For the **prototype** we used _NFC reader, NFC tags, LED signs_ and a _Raspberry Pi_.
 
