@@ -6,4 +6,4 @@ With the input from our [personas](https://github.com/kati16/9to5connect/wiki/Pe
 The Value Proposition is a basis for the UVP and the Customer segments of our Lean Canvas.
 # Lean Canvas
 
-![Lean Canvas](https://user-images.githubusercontent.com/43638090/51801350-b9142c80-223c-11e9-86de-3a6f9d195ee1.PNG)
+![Lean Canvas](https://user-images.githubusercontent.com/43638090/51863495-738d5780-2341-11e9-89f6-0d59a0d68e3b.PNG)
