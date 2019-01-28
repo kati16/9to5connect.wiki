@@ -1,7 +1,7 @@
 Using our [User Stories](https://github.com/kati16/9to5connect/wiki/User-Stories) we created a User Story Mapping to combine the acceptance criteria named by our potential users with our ideal Customer Journey. This method is very common in software development and helps understanding and visualizing the product and the process it is supposed to serve.<br>
 Our User Story Mapping identifies three different user profiles: the meeting manager/host, the meeting participant, and the intern. Whereas all three have the basic role of a meeting attendee, and the intern gets a special position as an assistant to clarify some workflows.
 <br>
-<img src="https://user-images.githubusercontent.com/43637926/51823332-6a6b9e80-22df-11e9-80ca-d0c393cc4879.PNG" width="200" height="170" />
+<img src="https://user-images.githubusercontent.com/43637926/51823332-6a6b9e80-22df-11e9-80ca-d0c393cc4879.PNG" width="250" height="175" />
 ### User Story Mapping<br>
 ![MVP](https://user-images.githubusercontent.com/43637926/51790033-5cf3ce80-2190-11e9-9d06-8c5a9ce7c005.png)
 <br>
