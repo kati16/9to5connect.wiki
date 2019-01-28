@@ -24,7 +24,7 @@ In the **Exploration** phase an MVP was developed with prototyping. The document
 
 In the **Experimentation** & **Evaluation** the developed concept was tested and the results analysed and interpreted. The documentation of the design and the development process (hypotheses, testbeds, issues) was prepared by _Katharina S._
 
-The script for the **Video** was developed by the team and recorded in a box paper. _Katerina O._ was responsible for the camera recording and editing of the video. The sound recordings were recorded by _Tamara S._
+The script for the **Video** was developed by the team and recorded in a box paper. _Katerina O._ was responsible for the camera recording and editing of the video. The sound was recorded by _Tamara S._
 
 
 ## Tools & Equipment
