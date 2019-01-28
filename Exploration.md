@@ -1,5 +1,5 @@
 In this phase it is important for us to define which soft- and hardware components would be needed for our solution to function and in order to fulfill the [IoT criteria](https://github.com/kati16/9to5connect/wiki/IoT-Design-Principles). Therefore we also took a look at the [IoT architecture](https://github.com/kati16/9to5connect/wiki/IoT-Architecture-&-Communication-Principles), as well as the [communication methods](https://github.com/kati16/9to5connect/wiki/IoT-Architecture-and-Communication-Principles) between all components.<br>
-One Page holds a closer look at our (https://github.com/kati16/9to5connect/wiki/User-Story) in order to keep a value-oriented focus. 
+One Page holds a closer look at our [User Stories](https://github.com/kati16/9to5connect/wiki/User-Story) in order to keep a value-oriented focus. 
 
 ### Solution Implementation
 Based on these [User Stories](https://github.com/kati16/9to5connect/wiki/User-Story) our solution has the following hard-/and software requirements:
