@@ -20,7 +20,8 @@ Common communication standards include:
 ![](https://user-images.githubusercontent.com/43636799/51627066-502d6b80-1f41-11e9-9a7e-b6fae7528b9f.png)
 [Source](https://www.researchgate.net/figure/Use-of-various-protocols-in-IoT-communication-layers_fig5_315456657)
 
- 
+![](https://user-images.githubusercontent.com/43637271/51801749-152d7f80-2242-11e9-9aa6-4e4cb04bfe83.png)
+According to Fleisch's architecture model, the **physical thing** is the table, the **sensors and actuators** are our NFC readers, name tags and seating plan, the **connectivity** is the NFC, USB and ethernet link between the devices. **Analytics** is not yet covered by our prototype other then the simple processing of the NFC reader information and distributing that information to the seating plan, name tags and triggering the email summary which represent our **digital services**. 
 
 When looking at the physical layers of communication between the individual components of 9to5connect,
 the choice for the method of the table reading information from the badge was between WIFI, Bluetooth and NFC. 
