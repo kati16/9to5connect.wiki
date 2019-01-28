@@ -1,4 +1,4 @@
-# Brainstorming for a product idea:
+## Brainstorming for a product idea:
 We started the group work with a brainstorming of possible situations where close encounters occur and how embedded IoT could help overcoming obstacles.  
 The first few ideas could be categorized:  
 ### Dating:
