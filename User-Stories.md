@@ -1,7 +1,8 @@
-### User Stories
 In order to develop the right product we defined User Stories to keep a focus on the value instead of the output:
 ![](https://user-images.githubusercontent.com/43637926/51773421-169a6300-20ef-11e9-8559-277bfe5b92c6.png)
 <br>
+<br><br>
+### Acceptance Criteria
 These User Stories come with the following acceptance criteria which define the requirements for our solution:
 - every meeting participant needs to have some sort of a name tag which is clearly assignable to him
 - the name tags must always be with the correct person
