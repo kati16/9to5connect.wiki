@@ -4,7 +4,7 @@ We are students attending the IoT Course at the Herman Hollerith Zentrum. As par
 Therefore we describe the development process of our product 9to5 connect using the [Living Lab method](https://github.com/kati16/9to5connect/wiki/Living-Lab-Method): 
 After presenting the ideas that lead to the 9to5 connect project we will describe the [Co Creation](https://github.com/kati16/9to5connect/wiki/Co-Creation) Process. This applies concepts from different areas of our studies related to digital product development tools.
 The [Exploration](https://github.com/kati16/9to5connect/wiki/Exploration) phase contains the description of product during the test phase itself.
-In the [experimentation](https://github.com/kati16/9to5connect/wiki/Experimentation) and [evaluation ](https://github.com/kati16/9to5connect/wiki/Evaluation)phase we will show the validation of our hypothesis and our outcome of the product.
-Furthermore the foundations used in this paper, containing the [IOT Design Principles](https://github.com/kati16/9to5connect/wiki/IoT-Design-Principles) and the economic IOT principle are described 
+In the [experimentation](https://github.com/kati16/9to5connect/wiki/Experimentation) and [evaluation](https://github.com/kati16/9to5connect/wiki/Evaluation) phase we will show the validation of our hypothesis and our outcome of the product.
+Furthermore the foundations used in this paper, containing the [IoT Design Principles](https://github.com/kati16/9to5connect/wiki/IoT-Design-Principles) and the economic IoT principle are described 
 The [architecture and communication](https://github.com/kati16/9to5connect/wiki/IoT-Architecture-and-Communication-Principles) behavior is shown in the Issues of this wiki.
 The whole product is presented in a video documentation showing the embedded system in a test situation and explaining its benefits.
