@@ -29,10 +29,12 @@ The script for the **Video** was developed by the team and recorded in a box pap
 
 ## Tools & Equipment
 
-For the creation of the **Documentation** we used _Microsoft Office (Word, Excel, PowerPoint), Storiesonboard, Painter_ and _draw.io_.
+For the creation of the **documentation** we used _Microsoft Office (Word, Excel, PowerPoint), Storiesonboard, Painter_ and _draw.io_.
 
-The recording for the **Video** was done with a _camera_, a _smartphone_ and a _gimbal_. For editing _DaVinci Resolve_ was used.
+The recording for the **video** was done with a _camera_, a _smartphone_ and a _gimbal_. For editing _DaVinci Resolve_ was used.
 
-For the **Prototype** we used _NFC reader, NFC tags, LED signs_ and a _Raspberry Pi_.
+The voice over for the **video** was recorded with _Audacity_.
+
+For the **prototype** we used _NFC reader, NFC tags, LED signs_ and a _Raspberry Pi_.
 
 As **collaboration** and **storage** tools we used _Slack_ and _Dropbox_. The results were then uploaded to _Github_.
