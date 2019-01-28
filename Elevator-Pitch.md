@@ -20,5 +20,5 @@ Since our solution is new to the market we do not have a direct competitor. In a
 As [students](https://github.com/kati16/9to5connect/wiki/Organization)of the HHZ a digial HUB known for innovations and realizations of lean solutions we see ourself prepared for the challanges to bring our product to the market.
 
 ## Our Mission
-We connect people and help them use their full potential to gain a competitive advantage through networking seamlessly
+[We connect people and help them use their full potential to gain a competitive advantage through networking seamlessly](https://github.com/kati16/9to5connect/wiki/Vision)
 
