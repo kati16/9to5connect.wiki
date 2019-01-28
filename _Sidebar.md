@@ -20,6 +20,8 @@
 
 [Experimentation](https://github.com/kati16/9to5connect/wiki/Experimentation)<br>
 [Evaluation](https://github.com/kati16/9to5connect/wiki/Evaluation)<br>
+* [Expected Outcome](-)
+* [Validation](-)
 
 # Video
 [Video]
