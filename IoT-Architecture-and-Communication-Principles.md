@@ -21,9 +21,10 @@ Common communication standards include:
 [Source](https://www.researchgate.net/figure/Use-of-various-protocols-in-IoT-communication-layers_fig5_315456657)
 
  
-When we are looking at the physical layer of communication between the badge and the table, our choice was between Wifi, Bluetooth, and NFC.
-For our use case where only communication within a few centimeters is necessary and the badges should work as a passive communicator, we selected Near Field communication for our prototype. 
-The NFC reader and the LED nametags are both communicating via USB with the Raspberry Pi. 
+The next step is looking at the physical layers of communication between the individual components of 9to5connect. 
+The choice for the method of the table reading information from the badge was between WIFI, Bluetooth and NFC. 
+For our use case we only need those two components to communicate within a few centimeters and the badges only work as passive communicators, therefore we selected Near Field Communication for our prototype. 
+The NFC reader of the table, and the LED nametags are both communicating with the Raspberry Pi via USB.
 
 The application will then use IP and TCP for the communication with the company contacts database and email server which is then accessible for the users via HTTPS. 
 
