@@ -5,8 +5,9 @@ Our User Story Mapping identifies three different user profiles: the meeting man
 ### User Story Mapping<br>
 ![MVP](https://user-images.githubusercontent.com/43637926/51823965-45782b00-22e1-11e9-8935-b91019ef8ead.png)
 <br>
-
 [Enlarged image](https://user-images.githubusercontent.com/43637926/51823965-45782b00-22e1-11e9-8935-b91019ef8ead.png)
+
+
 Our User Story Mapping additionally includes two different sections: the MVP and "Undefined".<br>
 **MVP** is short for minimum viable product and describes a version of our product that is shipable. Here, shipable is defined for the product to fulfill the minimum acceptance criteria hard- and softwarewise. <br>
 **Unscheduled** contains a variety of different features which potentially enhace our product and may be developed in future releases.
