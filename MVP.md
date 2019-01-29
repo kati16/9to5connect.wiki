@@ -11,3 +11,8 @@ Our User Story Mapping identifies three different user profiles mentioned in our
 Our User Story Mapping additionally includes two different sections: the MVP and "Undefined".<br>
 **MVP** is short for minimum viable product and describes a version of our product that is shipable. Here, shipable is defined for the product to fulfill the minimum acceptance criteria hard- and softwarewise. <br>
 **Unscheduled** contains a variety of different features which potentially enhace our product and may be developed in future releases.
+
+
+## Decision for the MVP
+
+
