@@ -1,5 +1,5 @@
 Using our [User Stories](https://github.com/kati16/9to5connect/wiki/User-Stories) we created a User Story Mapping to combine the acceptance criteria named by our potential users with our ideal Customer Journey. Specifically, we want to visualize the process user take along our 9to5connect solution to emphazise the sections, where the acceptance criteria needs to be met. This method is very common in software development and helps understanding and visualizing the product and the process it is supposed to serve.<br>
-Our User Story Mapping identifies three different user profiles: the meeting manager/host, the meeting participant, and the intern. Whereas all three have the basic role of a meeting attendee, and the intern gets a special position as an assistant to clarify some workflows.
+Our User Story Mapping identifies three different user profiles mentioned in our [personas](https://github.com/kati16/9to5connect/wiki/Persona): the meeting manager/host, the meeting participant, and the intern. Whereas all three have the basic role of a meeting attendee, and the intern gets a special position as an assistant to clarify some workflows.
 <br><br>
 <img src="https://user-images.githubusercontent.com/43637926/51823332-6a6b9e80-22df-11e9-80ca-d0c393cc4879.PNG" width="275" height="175" />
 ### User Story Mapping<br>
