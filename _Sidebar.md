@@ -1,5 +1,5 @@
 # General
-[Introduction](https://github.com/kati16/9to5connect/wiki/Introduction)<br>
+[Introduction](https://github.com/kati16/9to5connect/wiki)<br>
 [Organization](https://github.com/kati16/9to5connect/wiki/Organization)<br>
 [Living Lab Method](https://github.com/kati16/9to5connect/wiki/Living-Lab-Method)<br>
 [IoT Design Principles](https://github.com/kati16/9to5connect/wiki/IoT-Design-Principles)<br>
