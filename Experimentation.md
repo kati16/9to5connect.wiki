@@ -17,7 +17,7 @@ To test the 9to5connect meeting table, we implemented a smart meeting table in a
 
 ## Data Collection
 
-In order to test the hypotheses formulated, the following data are collected by means of a questionnaire:
+In order to test the hypotheses formulated, the following data is collected by means of a questionnaire:
 
 **Usage**
 * **Group size**: How many people are taking part in a typical meeting supported by 9to5connect at the same time?
