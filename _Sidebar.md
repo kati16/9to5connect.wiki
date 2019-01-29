@@ -9,6 +9,7 @@
 * [Vision](https://github.com/kati16/9to5connect/wiki/Vision) <br>
 * [Persona](https://github.com/kati16/9to5connect/wiki/Persona) <br>
 * [Value Proposition Canvas](https://github.com/kati16/9to5connect/wiki/Value-Proposition-Canvas) <br>
+* [IoT Business Model Logic](https://github.com/kati16/9to5connect/wiki/IoT-Business-Model-Logic)
 * [Elevator Pitch](https://github.com/kati16/9to5connect/wiki/Elevator-Pitch) <br>
 
 [Exploration](https://github.com/kati16/9to5connect/wiki/Exploration)<br>
