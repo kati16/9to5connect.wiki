@@ -17,16 +17,16 @@ The Living Lab Method consists of the following four phases and main activities,
 
 
 
-## Co-Creation
+## [Co-Creation](https://github.com/kati16/9to5connect/wiki/Co-Creation)
 The co-creation phase serves the analysis of problems, needs and the market, ideation & co-design. Users and other stakeholders are involved as described above. The most commonly used tools during the co-creation phase adopted are focus groups, interviews, brainstorming sessions and questionnaires. All these tools can be used concurrently to build a clear picture of either a market or a targeted user. For supporting a clear picture of the developed ideas additional canvas methods are often used. For the following phases the most promising idea is selected by ranking or filtering.
 
-## Exploration
+## [Exploration](https://github.com/kati16/9to5connect/wiki/Exploration)
 In the exploration phase, prototyping (e.g. rapid prototyping, fake mock-ups) is used to investigate whether the idea from the co-creation phase works. The benefit of a prototype that simulates products or services is that the Idea becomes more plastic which makes it easier to explain it to the engaged stakeholders to gather feedback on the idea. As a result of the exploration, an MVP of the application is determined and substantiated.
 
-## Experimentation
+## [Experimentation](https://github.com/kati16/9to5connect/wiki/Experimentation)
 In the experiment phase the MVP is tested. First the Living Lab setup and the users are described. In addition, hypotheses are formulated and the data necessary for the validation of these hypotheses are defined. For the test phase it is necessary to implement a proper level of technological artifacts to experience live scenarios with a larger number of users while collecting data which will be analyzed in their context during the evaluation activity.
 
-## Evaluation
+## [Evaluation](https://github.com/kati16/9to5connect/wiki/Evaluation)
 The aim of the evaluation phase is to improve the service/product with the results of the experiment phase. The test results will be evaluated and the hypotheses will be validated. The findings derived from the data analysis should then improve the service/product. Professional & Expert Evaluations as well as focus groups are used for this purpose.
 The next iteration will now begin with the identified issues and lessons learned.
 
