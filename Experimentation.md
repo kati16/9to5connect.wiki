@@ -7,7 +7,7 @@ To test the 9to5connect meeting table, we implemented a smart meeting table in a
 ![setup](https://user-images.githubusercontent.com/43637271/51882858-b28ecd80-2380-11e9-9ed1-4a0e9a23aab5.png) 
 
 
-## Hypothesen
+## Hypotheses
 
 1.	Employees and customers who use 9to5connect in meetings find meetings with unknown participants more pleasant. To verify this assumption, at least 75% of the interviewed users must agree with this statement.
 
