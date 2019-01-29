@@ -2,7 +2,7 @@ To test the product, user recognition was implemented through the table and name
 
 ## Living Lab Setup
 
-To test the 9to5connect meeting table, we implemented a smart meeting table in a large cooperation company. Over a period of one month, around 80 meetings were held with a total of over 350 users using 9to5connect. The prerequisite for these meetings was that at least two participants did not know each other personally or worked together regularly. After the meeting, users were asked to rate their meeting with the smart meeting table using a questionnaire sent to them.
+To test the 9to5connect meeting table, we implemented a smart meeting table in a large cooperation. Over a period of one month, around 80 meetings were held with a total of over 350 users using 9to5connect. The prerequisite for these meetings was that at least two participants did not know each other personally or worked together regularly. After the meeting, users were asked to rate their meeting with the smart meeting table using a questionnaire sent to them.
  
 ![setup](https://user-images.githubusercontent.com/43637271/51882858-b28ecd80-2380-11e9-9ed1-4a0e9a23aab5.png) 
 
