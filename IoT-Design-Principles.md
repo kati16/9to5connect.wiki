@@ -2,7 +2,8 @@ The basic idea of IoT (Internet of Things) is to embed devices equipped with sen
 
 In order to ensure that products and services meet these typical requirements for good IoT applications, it is recommended that the design principles characteristic of IoT (underlying common principles across different applications) are observed during development. Some of these principles are explained in more detail below:
 
-## Embedding
+_**Embedding**_
+
 Smart object computers are created when computers that embed the real world in such a way that they are no longer recognizable as such and do not limit the actual use of the object. One no longer speaks of embedding when the computer requires attention for its own purpose.
 
 ## Invisibility
