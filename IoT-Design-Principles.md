@@ -13,3 +13,5 @@ The principle of feedback limits the principle of invisibility so that the invis
 
 ## Manual Override
 An intervention by the user overwrites the automatic settings. This means that the manual process must be recognized and accepted by the system.
+
+The fitting of our solution 9to5connect will later be checked against these design principles in the [evaluation phase](https://github.com/kati16/9to5connect/wiki/Evaluation)
