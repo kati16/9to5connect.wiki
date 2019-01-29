@@ -5,7 +5,7 @@ Basically it can be said that the implemented MVP works and offers added value f
 
 **1. Hypothesis:** Employees and customers who use 9to5connect in meetings find meetings with unknown participants more pleasant. To verify this assumption, at least 75% of the interviewed users must agree with this statement.
 
-It was confirmed that employees and customers who use 9to5connect in meetings with unknown participants find it particularly pleasant. This was particularly due to the additional security in the personal interaction and the avoidance of embarrassing moments (such as forgetting the name of the other person).
+It was confirmed that employees and customers who use 9to5connect in meetings with unknown participants find it particularly pleasant. This was particularly due to the additional security in the personal interaction and the avoidance of embarrassing moments (such as forgetting the name of the other person). It was further mentioned by the interviewees that in order to pronounce the names correctly an option to display phonetics should be considered. 
 
 **2. Hypothesis:** Employees and customers who use 9to5connect in a meeting can better remember meeting content after the meeting. To verify this assumption, at least 75% of the users surveyed must agree with this statement.
 
