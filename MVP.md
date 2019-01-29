@@ -10,9 +10,12 @@ Our User Story Mapping identifies three different user profiles mentioned in our
 
 Our User Story Mapping additionally includes two different sections: the MVP and "Undefined".<br>
 **MVP** is short for minimum viable product and describes a version of our product that is shipable. Here, shipable is defined for the product to fulfill the minimum acceptance criteria hard- and softwarewise. <br>
-**Unscheduled** contains a variety of different features which potentially enhace our product and may be developed in future releases.
+**Unscheduled** contains a variety of different features which potentially enhace our product and may be developed in future releases.<br>
 
-
-## Decision for the MVP
-
+### Decision for the MVP
+When defining the specifications for our 9to5connect table, it was important to seperate them whether they will be part of the MVP or not. The prime decision criteria was, whether the individual specification is needed to fulfill the acceptance criteria to satisfy the customer needs defined be the [User Stories](https://github.com/kati16/9to5connect/wiki/User-Stories).
+* **automatic meeting start (timeframe)**: the MVP solution requires someone to officially start the meeting and the 9to5connect table. An automated beginning requires various indicators, such as a timeframe, where the meeting was originally scheduled and raises many questions that require technical or procedurally solutions, such as should the meeting table start event though the meeting might not take place? What happens if a meeting takes longer and another team's time slot beginns? As the display infront of the meeting manager is part of the solution it is a comparatively small media break which we accept in our MVP prototype
+* **links to social media profiles**: adding social media profiles to the company badge might cause data privacy issues and requires a bigger memory of the NFC tag. Therefore, our MVP only accounts the e-mail adress, as this is the primary communication method in a business context
+* **automatic meeting start (person-related)**: the issues why this solution is not implemented in our MVP are similar to the automatic meeting start that is defined by a timeframe. As this adaption can be implemented by including further sensors/readers/beacons it is prefered to the time-based one as e.g. the issue of overlapping meetings cannot occur. Yet, it only eliminates a minor media break which we accept in our MVP
+* **meeting recording**: recording a meeting is only a further benefit if it comes with an automatic speech-to-text transformation. As 
 
