@@ -24,7 +24,7 @@ Usage
 * Frequency: How often does a person use the nameplate feature?
 
 Machine
-* Embedding: Correct ads on the name tags
+* Embedding: Correct display of names on the name tags
 * Invisibility: Simple reading of the correct badge
 * Feedback: Overview on the Meeting Host Display
 * Manual Override: Receiving a contact summary after the end of the meeting
