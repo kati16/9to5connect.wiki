@@ -19,18 +19,18 @@ To test the 9to5connect meeting table, we implemented a smart meeting table in a
 
 In order to test the hypotheses formulated, the following data are collected by means of a questionnaire:
 
-Usage
+**Usage**
 * **Group size**: How many people are taking part in a typical meeting supported by 9to5connect at the same time?
 * **Frequency**: How often does a person use the nameplate feature?
 
-Machine
+**Machine**
 * **Embedding**: The implemented technology does not limit the function of the table or irritates the user in any way.
 * **Invisibility**: Displaying the names on the name tags without the user actively having to make an operation other than sitting at the table as usual
 * **Feedback**: Overview on the Meeting Host Display is easy to operate
 * **Manual Override**: Being able to edit the receiver list of the contact summary after the end of the meeting manually 
 
 
-Satisfaction
+**Satisfaction**
 * **Benefit**: How often do the same people book a meeting room with 9to5connect?
 * **Relief**: Participants rate the supported meeting as more pleasant.
 * **Focus**: Participants can remember more meeting content
