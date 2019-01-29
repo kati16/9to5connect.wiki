@@ -17,6 +17,7 @@ The biggest drawback was the use of 9to5connect at meetings with media breaks. I
 * Integration of telephone & video conferences
 * First and last name visible
 * Users need an additional photo to the contact information in order to connect them better with the conversations in the meeting.
+* Integration of phonetic features.
 
 The aim of the evaluation phase is to improve the service or the product with the results of the experimental phase. Therefore, the next step must be a second iteration in which the issues identified here are addressed.
 
